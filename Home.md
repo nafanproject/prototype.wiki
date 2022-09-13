@@ -1,9 +1,11 @@
 This document describes the interface of the NAFAN prototype.  It begins with creating a nafan_admin and discusses creation of users, repositories, and finding aids.
 
 
-**Database Preparation**
+## **Database Preparation**
 
 The first step when creating a new NAFAN web application after installing the application is to create a nafan_admin user in the associated database.  The name and email are irrelevant but should be valid.  The important fields are the user_type which should be set to nafan_admin and the status which should be set to Active.  Currently there is no password encryption for NAFAN, so the password can be set in plain text.
+
+## Admin Login
 
 Once this user is created, this new admin can login to the NAFAN application.  The admin is greeted with this:
 
@@ -21,5 +23,5 @@ The Join Us entry for a repository will continue to show on the admin page until
 
 
 
-**NAFAN Users**
+## **NAFAN Users**
 
