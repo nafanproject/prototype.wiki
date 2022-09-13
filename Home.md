@@ -1,2 +1,3 @@
-Welcome to the prototype wiki!
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/92376088/189983088-a3cc932c-a559-4d43-b80a-8700e3541cdf.png">
+This document describes the interface of the NAFAN prototype.  It begins with creating a nafan_admin and discusses creation of users, repositories, and finding aids.
+
+
