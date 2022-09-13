@@ -1,3 +1,21 @@
 This document describes the interface of the NAFAN prototype.  It begins with creating a nafan_admin and discusses creation of users, repositories, and finding aids.
 
 
+**Database Preparation**
+
+The first step when creating a new NAFAN web application after installing the application is to create a nafan_admin user in the associated database.  The name and email are irrelevant but should be valid.  The important fields are the user_type which should be set to nafan_admin and the status which should be set to Active.  Currently there is no password encryption for NAFAN, so the password can be set in plain text.
+
+Once this user is created, this new admin can login to the NAFAN application.  The admin is greeted with this:
+
+<img width="1112" alt="image" src="https://user-images.githubusercontent.com/92376088/189997328-a3a2ea8d-8785-4a8c-9db0-3bc818f673c6.png">
+
+This is the "Home" page for nafan_admins.  This page allows navigation.  Also on this page may be Join Us requests from repositories that have requested to join the NAFAN application.  These are filled out on the public Join Us page.
+
+<img width="914" alt="image" src="https://user-images.githubusercontent.com/92376088/189997743-d36ce9e0-7e04-49f0-947e-4fbb79173a99.png">
+
+If there is an awaiting join us request, it will resemble this:
+
+<img width="573" alt="image" src="https://user-images.githubusercontent.com/92376088/189998063-a70b9756-f0d9-48c7-acca-c557006fc67e.png">
+
+The join us entry for a repository will continue to show on the admin page until the Clear button is chosen.
+
