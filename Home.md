@@ -13,9 +13,13 @@ This is the "Home" page for nafan_admins.  This page allows navigation.  Also on
 
 <img width="914" alt="image" src="https://user-images.githubusercontent.com/92376088/189997743-d36ce9e0-7e04-49f0-947e-4fbb79173a99.png">
 
-If there is an awaiting join us request, it will resemble this on the admin page:
+If there is an awaiting Join Us request, it will resemble this on the admin page:
 
 <img width="853" alt="image" src="https://user-images.githubusercontent.com/92376088/189998325-31cbaf48-a95a-4c34-b528-5783961be9f1.png">
 
-The join us entry for a repository will continue to show on the admin page until the Clear button is chosen.
+The Join Us entry for a repository will continue to show on the admin page until the Clear button is chosen.
+
+
+
+**NAFAN Users**
 
