@@ -29,3 +29,22 @@ The Join Us entry for a repository will continue to show on the admin page until
 
 The Users pages are only accessible by nafan admins and contributor admins.  The nafan admin has the capability to add, remove, and assign roles and repositories to any user within the system.  The contributor admin has the ability to add any number of users, but can only create other contributor admins and contributors.  Further, the contributor admin can only assign repositories the nafan admin has already assigned to them.
 
+<img width="791" alt="image" src="https://user-images.githubusercontent.com/92376088/191014920-e4045709-ed22-4324-94c5-535130ae640e.png">
+
+
+The above fields are used when creating a user.  The key ones are the email and the user type.  The email should be unique although that check is not yet in the prototype.  The user type controls the actions a user can take within the NAFAN application.  Beyond the prototype, the password field should not be on this page at all and a different method for passwords should be created.  
+
+The status field is used to make users active/inactive.  In the final implementation of the application, the Delete capability should be sparingly used if even available to all users as removing a user who has previously done actions within the website will corrupt the auditing.
+
+<img width="1029" alt="image" src="https://user-images.githubusercontent.com/92376088/191016436-cc2e9e99-ad9c-4b20-a524-069e60ea105f.png">
+
+The Repositories page associated to users allows the assignment of repositories.  In the image above, Sarah Jones is assigned the 1803 house repository.  She is only able to add and edit finding aids associated to that repository.  If it is desired to give Sarah more repositories to manage, the search field allows more to be discovered and assigned.  The image below is a partial clip of repositories with the name "Buffalo" in them.
+
+<img width="947" alt="image" src="https://user-images.githubusercontent.com/92376088/191017122-179c1316-818e-4c0b-9580-07a24807ce85.png">
+
+Removing a repository from a user has no effect on auditing.
+
+
+
+
+
