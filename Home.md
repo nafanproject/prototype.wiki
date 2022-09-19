@@ -36,6 +36,8 @@ The above fields are used when creating a user.  The key ones are the email and 
 
 The status field is used to make users active/inactive.  In the final implementation of the application, the Delete capability should be sparingly used if even available to all users as removing a user who has previously done actions within the website will corrupt the auditing.
 
+<img width="1382" alt="image" src="https://user-images.githubusercontent.com/92376088/191017736-7762a5e5-6173-401e-981f-1372f5c86e68.png">
+
 <img width="1029" alt="image" src="https://user-images.githubusercontent.com/92376088/191016436-cc2e9e99-ad9c-4b20-a524-069e60ea105f.png">
 
 The Repositories page associated to users allows the assignment of repositories.  In the image above, Sarah Jones is assigned the 1803 house repository.  She is only able to add and edit finding aids associated to that repository.  If it is desired to give Sarah more repositories to manage, the search field allows more to be discovered and assigned.  The image below is a partial clip of repositories with the name "Buffalo" in them.
