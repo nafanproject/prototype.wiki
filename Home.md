@@ -38,6 +38,7 @@ The Join Us entry for a repository will continue to show on the admin page until
 
 <img width="1418" alt="image" src="https://user-images.githubusercontent.com/92376088/191013789-a52b487b-2d80-470f-977c-51d1ffc0b640.png">
 
+
 The Users pages are only accessible by nafan admins and contributor admins.  The nafan admin has the capability to add, remove, and assign roles and repositories to any user within the system.  The contributor admin has the ability to add any number of users, but can only create other contributor admins and contributors.  Further, the contributor admin can only assign repositories the nafan admin has already assigned to them.
 
 <img width="791" alt="image" src="https://user-images.githubusercontent.com/92376088/191014920-e4045709-ed22-4324-94c5-535130ae640e.png">
