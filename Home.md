@@ -1,10 +1,5 @@
 This document describes the interface of the NAFAN prototype.  It begins with creating a nafan_admin and discusses creation of users, repositories, and finding aids.
 
-
-## **Database Preparation**
-
-The first step when creating a new NAFAN web application after installing the application is to create a nafan_admin user in the associated database.  The name and email are irrelevant but should be valid.  The important fields are the user_type which should be set to nafan_admin and the status which should be set to Active.  Currently there is no password encryption for NAFAN, so the password can be set in plain text.
-
 ## Roles
 
 nafan_admin
@@ -18,6 +13,10 @@ This role is for people who only work on finding aids.  When they log in, they a
 
 researcher
 This role is defined in the code but as of yet has no special use.
+
+## **Database Preparation**
+
+The first step when creating a new NAFAN web application after installing the application is to create a nafan_admin user in the associated database.  The name and email are irrelevant but should be valid.  The important fields are the user_type which should be set to nafan_admin and the status which should be set to Active.  Currently there is no password encryption for NAFAN, so the password can be set in plain text.
 
 ## Admin Login
 
@@ -35,9 +34,7 @@ If there is an awaiting Join Us request, it will resemble this on the admin page
 
 The Join Us entry for a repository will continue to show on the admin page until the Clear button is chosen.
 
-
-
-## **NAFAN Users**
+## **User Accounts**
 
 <img width="1418" alt="image" src="https://user-images.githubusercontent.com/92376088/191013789-a52b487b-2d80-470f-977c-51d1ffc0b640.png">
 
