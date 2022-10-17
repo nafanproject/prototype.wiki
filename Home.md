@@ -5,6 +5,20 @@ This document describes the interface of the NAFAN prototype.  It begins with cr
 
 The first step when creating a new NAFAN web application after installing the application is to create a nafan_admin user in the associated database.  The name and email are irrelevant but should be valid.  The important fields are the user_type which should be set to nafan_admin and the status which should be set to Active.  Currently there is no password encryption for NAFAN, so the password can be set in plain text.
 
+## Roles
+
+nafan_admin
+This role represents an internal NAFAN administrator.  These users log into the nafan_admin.html page and view a list of join requests.  They can add users to any repository and add additional NAFAN admins.  They are able to perform all repository and finding aid actions for an institution, although with the findings in the Shift Collective report leaving this capability in place is problematic.
+
+contributor_admin
+This role represents the primary contacts for a repository. These users log into the contributor_admin.html page. Once established by the NAFAN admin, they can create other users from their assigned repositories and assign any repositories the are currently assigned to their users.  They are able to edit information about their repositories and create and modify finding aids.
+
+contributor
+This role is for people who only work on finding aids.  When they log in, they are directed to the finding aid page where they can create and modify finding aids.  On that page if they are assigned more than one repository, a drop down is shown displaying the repositories so they can switch among them.
+
+researcher
+This role is defined in the code but as of yet has no special use.
+
 ## Admin Login
 
 Once this user is created, this new admin can login to the NAFAN application.  The admin is greeted with this:
