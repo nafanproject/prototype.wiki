@@ -68,7 +68,7 @@ The list of repositories within NAFAN is accessible from the nafan_admin login p
 
 <img width="1560" alt="image" src="https://user-images.githubusercontent.com/92376088/196242424-e515e437-eb66-498f-a018-9397ae9bd808.png">
 
-The Edit page:
+The Edit/New page:
 
 <img width="1551" alt="image" src="https://user-images.githubusercontent.com/92376088/196242625-d21639f7-f2fd-405c-b1e5-62f6e3fd2786.png">
 
