@@ -64,6 +64,15 @@ Removing a repository from a user has no effect on auditing.
 
 ## Repositories
 
+The list of repositories within NAFAN is accessible from the nafan_admin login page.  This page lists the repositories and can be searched.  The Edit link in the grid allows for editing the repository's information.  The Finding Aids link takes the user to the list of Finding Aids for the repository.  New repositories are created through the New button.  Once a repository is created, users can be assigned to it.
+
+<img width="1560" alt="image" src="https://user-images.githubusercontent.com/92376088/196242424-e515e437-eb66-498f-a018-9397ae9bd808.png">
+
+The Edit page:
+
+<img width="1551" alt="image" src="https://user-images.githubusercontent.com/92376088/196242625-d21639f7-f2fd-405c-b1e5-62f6e3fd2786.png">
+
+
 
 
 
