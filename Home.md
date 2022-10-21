@@ -18,6 +18,8 @@ This role is defined in the code but as of yet has no special use.
 
 The first step when creating a new NAFAN web application after installing the application is to create a nafan_admin user in the associated database.  The name and email are irrelevant but should be valid.  The important fields are the user_type which should be set to nafan_admin and the status which should be set to Active.  Currently there is no password encryption for NAFAN, so the password can be set in plain text.
 
+Another likely step need for the database is the uploading of the repository database.  There is code in the application at upload_repositories in the views.py file.  This would need to be called from somewhere.  The de-duplicated file is in the media file and it is called RepoDataDeDup.csv.  This has been generated from the publicly available RepoData.csv file where the duplicate lines of a repository have been combined.  This typically entailed pulling the P.O. Box from a second line into a single line in the de-duplicated file.  It should be noted that the original file, while a magnificent effort, is not complete and contains entries which are not actually repositories.
+
 ## Admin Login
 
 Once this user is created, this new admin can login to the NAFAN application.  The admin is greeted with this:
