@@ -79,12 +79,14 @@ The Edit/New page:
 Finding aids are accessed from a link on the list of repositories available to the user.  This page allows the user to create, edit, and harvest finding aids as well as set default values for finding aids within a repository.  
 
 
-![image](https://user-images.githubusercontent.com/92376088/199969899-b6c7e642-43fc-4c9d-a93c-b9d6edde99b4.png)
+<img width="1685" alt="image" src="https://user-images.githubusercontent.com/92376088/199971311-3478601f-d6d2-4067-a9cf-7926e69a1b0e.png">
+
 
 
 To create a finding aid, the user selects one of the creation or ingestion options from the Create dropdown and select Create.
 
-![image](https://user-images.githubusercontent.com/92376088/199970039-9ef2f9f4-828d-40ad-a2ba-c8f2f9df8676.png)
+
+<img width="320" alt="image" src="https://user-images.githubusercontent.com/92376088/199971376-76097bbb-073b-4fbb-8a21-4eb15e269bd2.png">
 
 
 
