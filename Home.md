@@ -74,5 +74,7 @@ The Edit/New page:
 
 <img width="1551" alt="image" src="https://user-images.githubusercontent.com/92376088/196242625-d21639f7-f2fd-405c-b1e5-62f6e3fd2786.png">
 
+## Finding Aids
 
 
+![image](https://user-images.githubusercontent.com/92376088/199969268-eb7a01c1-861b-4630-9f55-fa166bbac120.png)
