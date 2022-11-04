@@ -28,7 +28,7 @@ Once this user is created, this new admin can login to the NAFAN application.  T
 
 This is the "Home" page for nafan_admins.  This page allows navigation.  Also on this page may be Join Us requests from repositories that have requested to join the NAFAN application.  These are filled out on the public Join Us page.
 
-<img width="914" alt="image" src="https://user-images.githubusercontent.com/92376088/189997743-d36ce9e0-7e04-49f0-947e-4fbb79173a99.png">
+<img width="1171" alt="image" src="https://user-images.githubusercontent.com/92376088/199966028-39f88c1f-e7d1-486d-8d23-445a33bb39aa.png">
 
 If there is an awaiting Join Us request, it will resemble this on the admin page:
 
