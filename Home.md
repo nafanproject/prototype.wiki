@@ -75,5 +75,4 @@ The Edit/New page:
 <img width="1551" alt="image" src="https://user-images.githubusercontent.com/92376088/196242625-d21639f7-f2fd-405c-b1e5-62f6e3fd2786.png">
 
 
-![image](https://user-images.githubusercontent.com/92376088/196703944-9da56336-f227-481e-acf9-0224068fb3f4.png)
 
