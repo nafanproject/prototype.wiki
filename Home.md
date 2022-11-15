@@ -82,12 +82,22 @@ Finding aids are accessed from a link on the list of repositories available to t
 <img width="1685" alt="image" src="https://user-images.githubusercontent.com/92376088/199971311-3478601f-d6d2-4067-a9cf-7926e69a1b0e.png">
 
 
-
 To create a finding aid, the user selects one of the creation or ingestion options from the Create dropdown and select Create.
 
 
 <img width="320" alt="image" src="https://user-images.githubusercontent.com/92376088/199971376-76097bbb-073b-4fbb-8a21-4eb15e269bd2.png">
 
 
+Using the Online Creation Form allows a user to create a finding aid from information directly entered on the website.  It is modeled after DACS guidelines.
+
+<img width="1058" alt="image" src="https://user-images.githubusercontent.com/92376088/201923622-ac7a7600-c66c-49ea-aca0-68fe002502f6.png">
+
+The EAD and MARC options allow a user to upload an EAD or MARC file directly into the NAFAN system.  The software as currently written does not do a complete parse of the file, but rather pulls elements relevant to the display and indexing of the information.  Once the file is uploaded, the user can Edit the ingested file in order to provide specific information that drives how the finding aid is displayed.
+
+<img width="481" alt="image" src="https://user-images.githubusercontent.com/92376088/201923768-e79f5b52-1108-4d69-8a71-43145be2653e.png">
+
+<img width="507" alt="image" src="https://user-images.githubusercontent.com/92376088/201923873-b1a09964-b3fb-44ba-9620-c791b426ebbd.png">
+
+The PDF Upload uses a form similar to the Online Creation to add information about the pdf file being added to the repository.  Once the information is saved, the pdf file itself can be attached so it is available on the public display of the finding aid.
 
 ![image](https://user-images.githubusercontent.com/92376088/199969268-eb7a01c1-861b-4630-9f55-fa166bbac120.png)
