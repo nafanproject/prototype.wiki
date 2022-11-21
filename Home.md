@@ -104,8 +104,12 @@ The PDF Upload uses a form similar to the Online Creation to add information abo
 
 ## Harvest
 
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/92376088/203055834-e7a89da5-1502-4770-9358-20a94033bfd8.png">
+
+
 ## Default Finding Aid Values
 
+<img width="1623" alt="image" src="https://user-images.githubusercontent.com/92376088/203055934-4fc59535-f39a-4fe5-8997-33c131436d00.png">
 
 
 ![image](https://user-images.githubusercontent.com/92376088/199969268-eb7a01c1-861b-4630-9f55-fa166bbac120.png)
