@@ -107,9 +107,12 @@ The PDF Upload uses a form similar to the Online Creation to add information abo
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/92376088/203055834-e7a89da5-1502-4770-9358-20a94033bfd8.png">
 
 
+The Harvest page is reached through the Finding Aids page for an individual repository.  Within it a finding aid or a set of finding aids can be designated for harvesting.  Different harvest types and file types can be specified.  The date/time functionality is not implemented, it is only displayed for demonstration of the idea.  The Harvest Now button is only displayed after the harvest has been saved and the page reentered through editing the entry.
+ 
 ## Default Finding Aid Values
 
 <img width="1623" alt="image" src="https://user-images.githubusercontent.com/92376088/203055934-4fc59535-f39a-4fe5-8997-33c131436d00.png">
 
+This page, also accessed through the repository's finding aid page allows a set of values to be designated as default for a repository's finding aids.  When a new finding aids is started, these values are populated into the creation page for a DACS finding aid.  They can be overwritten or left in place.
 
 ![image](https://user-images.githubusercontent.com/92376088/199969268-eb7a01c1-861b-4630-9f55-fa166bbac120.png)
